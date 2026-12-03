@@ -1,0 +1,34 @@
+
+/*---Navigation Bar---*/
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  padding: 0.25rem;
+  width: 98%;
+  background-color: #7a3a47; font-weight:bolder;
+   font-weight:bolder;
+  color:#c0d4db;
+  border-style: solid;
+}
+
+a{
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 1rem;
+    font-family:'Courier New', Courier, monospace;
+    text-decoration-line: underline;
+    color: #131B2B;
+}
+
+a:hover {
+
+  background-color: #cbd6da;
+}
+
+form{
+  display:flex;
+  flex-direction: column;
+}

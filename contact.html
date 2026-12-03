@@ -2,31 +2,48 @@
 <html lang="en">
 <Head>
     <meta charset="utf-8"/>
-    <link rel="stylesheet" href="styleindex.css">
+    <link rel="stylesheet" href="contact.css">
+    <script src="contact.js"></script> 
     <title>Tile Holder</title>
 
 </Head>
 <!---->
 <Body>
-    <form action:"">
+
+    <!--Navigation Bar-->
+    <div class="Navbar"><ul>
+       <a href="index.html">Home</a>
+       <a href="About.html">About us</a>
+        <a href="contact.html">Contact</a>
+        <a href="MoreCars.html">Cars</a>
+    </ul></div>
+
+    <!--Form fillout section-->
+    <form>
         <!--First name-->
-        <label for="first">First name:</label>
-        <input type="text" id="first" name="first" 
-            placeholder="Enter first name" required>
+        <label for="First">First name:</label>
+        <input type="text" id="First" name="First" 
+            placeholder="Enter first name" >
         <!--Second name-->
-        <label for="first">Second name:</label>
-        <input type="text" id="second" name="second" 
-            placeholder="Enter second name" required>
+        <label for="Second">Second name:</label>
+        <input type="text" id="Second" name="Second" 
+            placeholder="Enter second name">
         <!--Email-->
-        <label for="first">Email Adresss:</label>
-        <input type="text" id="first" name="first" 
-            placeholder="Enter your Email" required>  
+        <label for="Email">Email Adresss:</label>
+        <input type="Email" id="Email" name="Email" 
+            placeholder="Enter your Email">  
         <!--Reason for inquirery-->
-        <label for="cars">Reason for inquirery:</label>
-            <select name="Reason" id="Reason">
+        <label for="Inquirery">Reason for inquirery:</label>
+            <select name="Inquirery" id="Inquirery" >
                 <option value="General">General</option>
                 <option value="Feedback">Feedback</option>
                 <option value="TechSupport">Tech Support</option>
             </select>
-</form>
+        <!--Reason for Inquirery-->
+        <label for="Reason">Inquirery description:</label>
+        <textarea type="text" id="Reason" name="Reason" 
+           placeholder="Reason for Inquirery (Message)"> </textarea>
+        <!--Submit Form-->
+        <button type="Submit"> Submit </button>
+    </form>
 </Body>
